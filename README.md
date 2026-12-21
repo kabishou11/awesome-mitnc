@@ -437,6 +437,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved in this sw
 | [jwestrob/planet_gen](https://github.com/jwestrob/planet_gen) | — | confirmed | — |  |
 | [jwestrob/Script_Toybox](https://github.com/jwestrob/Script_Toybox) | — | confirmed | — |  |
 | [jwestrob/solenoid_finder](https://github.com/jwestrob/solenoid_finder) | — | confirmed | — |  |
+| [kabishou11/guildhouse](https://github.com/kabishou11/guildhouse) | — | confirmed | Python | Governed, self-hosted runtime for long-lived AI agent teams: versioned charters, bounded fresh-context delegation, hard budgets, human approvals, hash-chained receipts, topics, schedules, triggers and governed Slack/Feishu channels. |
 | [KaiyuanGONG/177Lu-PSMA-Therapy-Response-Prediction](https://github.com/KaiyuanGONG/177Lu-PSMA-Therapy-Response-Prediction) | — | confirmed | — |  |
 | [KaiyuanGONG/formula-to-pixel](https://github.com/KaiyuanGONG/formula-to-pixel) | — | confirmed | — |  |
 | [KaiyuanGONG/Gloss](https://github.com/KaiyuanGONG/Gloss) | — | confirmed | — |  |
